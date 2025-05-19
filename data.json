@@ -1,0 +1,44 @@
+{
+    "projects": [
+        {
+            "title": "Cryptocurrency-to-Fiat Conversion Platform",
+            "description": "Developed a mobile application enabling cryptocurrency transactions with local vendors. Utilized the Polygon-powered blockchain for secure storage. Integrated a hardware component, the CryptoSwift box, for real-time speech notifications to vendors.",
+            "technologies": ["Blockchain", "Mobile Dev", "Polygon"]
+        },
+        {
+            "title": "Car Damage Image Classifier - Ripik.AI Hackfest",
+            "description": "Developed an image classifier for categorizing car damages. Aimed to assist insurance companies in assessing claim legitimacy. Utilized skills in image classification and machine learning.",
+            "technologies": ["Machine Learning", "Image Classification", "AI"]
+        },
+        {
+            "title": "Medi-Bot - Healthcare Automation",
+            "description": "Developed an innovative system for senior medication management using Robotic Process Automation (RPA). Operates on a monthly basis, autonomously ordering crucial medications to eliminate manual intervention.",
+            "technologies": ["RPA", "Healthcare", "Automation"]
+        },
+        {
+            "title": "Portfolio Website",
+            "description": "Created a responsive portfolio website using Next.js and Tailwind CSS. Showcased skills, projects, and achievements in an elegant design.",
+            "technologies": ["Next.js", "Tailwind CSS", "React", "TypeScript"]
+        },
+        {
+            "title": "Visual Search Engine",
+            "description": "Implemented dual classification leveraging Hugging Face inference and a bespoke model for deeper insights.",
+            "technologies": ["Next.js", "TensorFlow", "MongoDB", "Flask"]
+        },
+        {
+            "title": "Customer Attrition Prediction",
+            "description": "Contributed to a Streamlit web application predicting customer attrition using Logistic Regression and K-Means Clustering.",
+            "technologies": ["Python", "Spark", "Streamlit", "Docker"]
+        },
+        {
+            "title": "SIH1460 - AICTE Skills Assessment Program",
+            "description": "Contributed to the development of a web-based adaptive multiple-choice question (MCQ) testing system for assessing engineering students in India.",
+            "technologies": ["AI", "Web Development", "Algorithm Design"]
+        },
+        {
+            "title": "Air Pollution Data Visualization",
+            "description": "Visualized air pollution data to infer the relation between pollution, population density, and weather.",
+            "technologies": ["Power BI", "Excel", "Data Visualization"]
+        }
+    ]
+}
