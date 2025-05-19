@@ -5,171 +5,292 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dhanush D - Portfolio</title>
     <link rel="stylesheet" href="styles.css">
-    <script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-<body>
-    <nav>
-        <div class="container">
-            <!-- <h1 class="logo">DD</h1> -->
-            <div class="menu-toggle">
-                <div class="bar"></div>
-                <div class="bar"></div>
-                <div class="bar"></div>
+<body class="bg-gray-50 font-sans text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-gray-900 text-white sticky top-0 z-10 shadow-lg">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <h1 class="text-xl font-bold"><a href="#home" class="hover:text-blue-400 transition duration-300">D</a>
+                </h1>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="menu-toggle" class="focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <ul class="hidden md:flex space-x-6">
+                    <li><a href="#home" class="hover:text-blue-400 transition duration-300">Home</a></li>
+                    <li><a href="#about" class="hover:text-blue-400 transition duration-300">About</a></li>
+                    <li><a href="#skills" class="hover:text-blue-400 transition duration-300">Skills</a></li>
+                    <li><a href="#education" class="hover:text-blue-400 transition duration-300">Education</a></li>
+                    <li><a href="#projects" class="hover:text-blue-400 transition duration-300">Projects</a></li>
+                    <li><a href="#achievements" class="hover:text-blue-400 transition duration-300">Achievements</a></li>
+                    <li><a href="#contact" class="hover:text-blue-400 transition duration-300">Contact</a></li>
+                </ul>
             </div>
-            <ul class="nav-list">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#achievements">Achievements</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4">
+                <ul class="flex flex-col space-y-3">
+                    <li><a href="#home" class="block hover:text-blue-400 transition duration-300">Home</a></li>
+                    <li><a href="#about" class="block hover:text-blue-400 transition duration-300">About</a></li>
+                    <li><a href="#skills" class="block hover:text-blue-400 transition duration-300">Skills</a></li>
+                    <li><a href="#education" class="block hover:text-blue-400 transition duration-300">Education</a></li>
+                    <li><a href="#projects" class="block hover:text-blue-400 transition duration-300">Projects</a></li>
+                    <li><a href="#achievements" class="block hover:text-blue-400 transition duration-300">Achievements</a></li>
+                    <li><a href="#contact" class="block hover:text-blue-400 transition duration-300">Contact</a></li>
+                </ul>
+            </div>
         </div>
     </nav>
 
-    <header id="home">
-        <div class="container">
-            <h1>Dhanush D</h1>
-            <p>4th Year B-Tech IT Student</p>
+    <!-- Header -->
+    <header id="home" class="bg-gradient-to-r from-blue-500 to-indigo-600 text-white py-24">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl font-bold mb-4">Dhanush D</h1>
+            <p class="text-xl">4th Year B-Tech IT Student</p>
+            <div class="mt-8">
+                <a href="#contact" class="bg-white text-blue-600 px-6 py-3 rounded-full font-medium hover:bg-gray-100 transition duration-300">Get In Touch</a>
+            </div>
         </div>
     </header>
 
     <main>
-        <section id="about">
-            <div class="container">
-                <h2>About Me</h2>
-                <br>
-                <p>An enthusiastic and dedicated pre-final year Information Technology student with a passion for technology and a diverse skill set. Eager to contribute my knowledge and skills to dynamic projects while continuously expanding my understanding of emerging technologies.</p>
-                <br>
-                <br>
+        <!-- About Section -->
+        <section id="about" class="py-16">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center mb-8">About Me</h2>
+                <p class="max-w-3xl mx-auto text-lg text-center mb-12">
+                    An enthusiastic and dedicated pre-final year Information Technology student with a passion for technology and a diverse skill set. Eager to contribute my knowledge and skills to dynamic projects while continuously expanding my understanding of emerging technologies.
+                </p>
 
-                <div class="about-grid">
-                    <div>
-                        <h3>Languages Known</h3>
+                <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                        <h3 class="text-xl font-semibold mb-3 text-blue-600">Languages Known</h3>
                         <p>Tamil, English, Hindi, Telugu</p>
                     </div>
-                    <div>
-                        <h3>Personality Traits</h3>
+                    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                        <h3 class="text-xl font-semibold mb-3 text-blue-600">Personality Traits</h3>
                         <p>Problem Solving, Critical Thinking, Idea Visualization, Man-Management, Negotiation, Leadership.</p>
                     </div>
-                    <div>
-                        <h3>Hobbies</h3>
+                    <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                        <h3 class="text-xl font-semibold mb-3 text-blue-600">Hobbies</h3>
                         <p>Field Hockey (represented various institutions and clubs in state and national level tournaments).</p>
                     </div>
                 </div>
             </div>
         </section>
-<hr>
-        <section id="skills">
-            <div class="container">
-                <br>
 
-                <h2>Technical Skills</h2>
-                <br>
+        <!-- Skills Section -->
+        <section id="skills" class="py-16 bg-gray-100">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center mb-12">Technical Skills</h2>
 
-                <div class="skills-grid">
-                    <div>
-                        <h3>Programming Languages</h3>
-                        <ul>
-                            <li>C</li>
-                            <li>Python</li>
-                            <li>Java</li>
-                            <li>JavaScript / TypeScript</li>
-                            <li>SQL (MySQL, MS SQL, PostgreSQL)</li>
-                        </ul>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-semibold mb-4 text-blue-600">Programming Languages</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">C</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Python</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Java</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">JavaScript</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">TypeScript</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">SQL</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">HTML5</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">CSS3</span>
+                        </div>
                     </div>
-                    <div>
-                        <h3>Other Skills</h3>
-                        <ul>
-                            <li>AWS Cloud Computing (EC2, RDS, S3, VPC, Lambda, CloudWatch, etc.)</li>
-                            <li>Penetration Testing (Website vulnerability)</li>
-                        </ul>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-semibold mb-4 text-blue-600">Frameworks & Libraries</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">React</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">Node.js</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">Express.js</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">Next.js</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">TensorFlow</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">PyTorch</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-semibold mb-4 text-blue-600">Databases & Cloud</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm">MongoDB</span>
+                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm">MySQL</span>
+                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm">PostgreSQL</span>
+                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm">MS SQL</span>
+                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm">AWS</span>
+                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm">Docker</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-md">
+                        <h3 class="text-xl font-semibold mb-4 text-blue-600">Other Skills</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm">AWS Cloud Computing</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm">Penetration Testing</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm">Machine Learning</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm">Deep Learning</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm">Computer Vision</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm">NLP</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm">Git</span>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
-        <hr>
-        <section id="education">
-            <div class="container">
-                <br>
-                <h2>Education</h2>
-                <br>
-                <div class="education-item">
-                    <h3>Rajalakshmi Engineering College (Thandalam)</h3>
-                    <p>Bachelor of Technology in Information Technology</p>
-                    <p>Graduation: 2025</p>
-                    <p>Current C.G.P.A: 7.7</p>
-                </div>
-                <div class="education-item">
-                    <h3>PSBB KK NAGAR SENIOR Secondary School (K.K.Nagar)</h3>
-                    <p>CBSE SSLC (2019): 82%</p>
-                    <p>CBSE Informatics Practices HSC (2021): 86%</p>
+
+        <!-- Education Section -->
+        <section id="education" class="py-16">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center mb-12">Education</h2>
+                
+                <div class="max-w-3xl mx-auto space-y-8">
+                    <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-blue-500">
+                        <h3 class="text-xl font-semibold text-gray-800">Rajalakshmi Engineering College (Thandalam)</h3>
+                        <p class="text-lg mt-2">Bachelor of Technology in Information Technology</p>
+                        <div class="mt-4 flex flex-wrap gap-4">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Graduation: 2025</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">Current C.G.P.A: 7.7</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-blue-500">
+                        <h3 class="text-xl font-semibold text-gray-800">PSBB KK NAGAR SENIOR Secondary School (K.K.Nagar)</h3>
+                        <div class="mt-4 flex flex-wrap gap-4">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">CBSE SSLC (2019): 82%</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">CBSE Informatics Practices HSC (2021): 86%</span>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
-        <hr>
-        <section id="projects">
-            <div class="container">
-                <br>
-                <h2>Projects</h2>
-                <br>
-                <div class="project-grid">
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-16 bg-gray-100">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center mb-12">Projects</h2>
+                
+                <div id="project-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                     <!-- Project cards will be dynamically added here using JavaScript -->
                 </div>
             </div>
         </section>
-        <hr>
-        <section id="achievements">
-            <div class="container">
-                <br>
-                <h2>Achievements</h2>
-                <br>
-           
-                    <li>Finalists (top 10 web3) in PECHACKS 36hr hackathon conducted by Major League Hacking and Panimalar Engineering college.</li>
-                    <li>Participated in Ripik.AI Hackfest conducted by Analytics Vidhya and got a ranking of 80/3536.</li>
-                    <li>Won 2nd place at HackOverflow v3 24hr hackathon, organized by Rajalakshmi Engineering College.</li>
-                    <li>Coordinated the Data Dash event at Design Summit 2k23 conducted by Rajalakshmi Engineering College.</li>
-                  
+
+        <!-- Achievements Section -->
+        <section id="achievements" class="py-16">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center mb-12">Achievements</h2>
+                
+                <ul class="max-w-3xl mx-auto space-y-4">
+                    <li class="bg-white p-5 rounded-lg shadow-md flex items-start">
+                        <div class="text-blue-500 mr-4">
+                            <i class="fas fa-trophy text-xl"></i>
+                        </div>
+                        <div>
+                            Finalists (top 10 web3) in PECHACKS 36hr hackathon conducted by Major League Hacking and Panimalar Engineering college.
+                        </div>
+                    </li>
+                    <li class="bg-white p-5 rounded-lg shadow-md flex items-start">
+                        <div class="text-blue-500 mr-4">
+                            <i class="fas fa-medal text-xl"></i>
+                        </div>
+                        <div>
+                            Participated in Ripik.AI Hackfest conducted by Analytics Vidhya and got a ranking of 80/3536.
+                        </div>
+                    </li>
+                    <li class="bg-white p-5 rounded-lg shadow-md flex items-start">
+                        <div class="text-blue-500 mr-4">
+                            <i class="fas fa-award text-xl"></i>
+                        </div>
+                        <div>
+                            Won 2nd place at HackOverflow v3 24hr hackathon, organized by Rajalakshmi Engineering College.
+                        </div>
+                    </li>
+                    <li class="bg-white p-5 rounded-lg shadow-md flex items-start">
+                        <div class="text-blue-500 mr-4">
+                            <i class="fas fa-users text-xl"></i>
+                        </div>
+                        <div>
+                            Coordinated the Data Dash event at Design Summit 2k23 conducted by Rajalakshmi Engineering College.
+                        </div>
+                    </li>
+                </ul>
             </div>
         </section>
-        <hr>
-        <section id="contact">
-            <div class="container">
-                <br>
-                <h2>Contact Information</h2>
-                <br>
-                <div class="contact-grid">
-                    <div>
-                        <i class="fas fa-phone"></i>
-                        <p>+91-6381206640</p>
-                    
-                        <i class="fas fa-envelope"></i>
-                        <p><a href="mailto:dhanushdpandian@gmail.com">dhanushdpandian@gmail.com</a></p>
-                   
-                        <i class="fas fa-globe"></i>
-                        <p><a href="http://dhanushpandian.co" target="_blank">dhanushpandian.co</a></p>
-                    
-                        <i class="fab fa-github"></i>
-                        <p><a href="https://github.com/dhanushpandian" target="_blank">Github</a></p>
-                    
-                        <i class="fab fa-linkedin"></i>
-                        <p><a href="https://www.linkedin.com/in/dhanush-d-pandian" target="_blank">Linkedin</a></p>
-                    
-                        <i class="fas fa-code"></i>
-                        <p><a href="https://leetcode.com/u/dhanushpandian/" target="_blank">LeetCode</a></p>
-                    
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 bg-gray-100">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center mb-12">Contact Information</h2>
+                
+                <div class="max-w-3xl mx-auto bg-white rounded-lg shadow-lg overflow-hidden">
+                    <div class="p-8">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-500 mr-4">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <p>+91-6381206640</p>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-500 mr-4">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <p><a href="mailto:dhanushdpandian@gmail.com" class="text-blue-600 hover:underline">dhanushdpandian@gmail.com</a></p>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-500 mr-4">
+                                    <i class="fas fa-globe"></i>
+                                </div>
+                                <p><a href="http://dhanushpandian.co" target="_blank" class="text-blue-600 hover:underline">dhanushpandian.co</a></p>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-500 mr-4">
+                                    <i class="fab fa-github"></i>
+                                </div>
+                                <p><a href="https://github.com/dhanushpandian" target="_blank" class="text-blue-600 hover:underline">Github</a></p>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-500 mr-4">
+                                    <i class="fab fa-linkedin"></i>
+                                </div>
+                                <p><a href="https://www.linkedin.com/in/dhanush-d-pandian" target="_blank" class="text-blue-600 hover:underline">Linkedin</a></p>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-blue-500 mr-4">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <p><a href="https://leetcode.com/u/dhanushpandian/" target="_blank" class="text-blue-600 hover:underline">LeetCode</a></p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer>
-        <div class="container">
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
             <p>&copy; 2024 Dhanush D. All rights reserved.</p>
         </div>
     </footer>
 
+    <!-- Script imports -->
+    <script src="https://cdn.tailwindcss.com"></script>
     <script src="script.js"></script>
 </body>
 </html>
