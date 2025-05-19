@@ -1,5 +1,20 @@
 {
     "projects": [
+         {
+      "title": "AnytoAny-ETL",
+      "description": "Built a smart ETL framework that uses Generative AI to transfer data seamlessly between heterogeneous databases. Integrated Google Gemini and LangGraph to generate transformation scripts from natural language and support interactive ETL pipelines for both SQL (PostgreSQL, MySQL, MSSQL, SQLite) and NoSQL (MongoDB) systems.",
+      "technologies": ["Generative AI", "LangGraph", "Google Gemini", "Streamlit", "ETL"]
+    },
+    {
+      "title": "LLM and Graph-Based Analysis for In-Silico Medical Data",
+      "description": "Developed an interactive web-based graph visualization tool for Neo4j databases using Flask and D3.js. Enabled real-time schema exploration with features like zoom, pan, and hover, and secure environment configuration for sensitive credentials.",
+      "technologies": ["Neo4j", "D3.js", "Flask", "Graph Visualization"]
+    },
+    {
+      "title": "Arch AI - Architecture Diagram Generator",
+      "description": "Created a Streamlit application that takes natural language input and auto-generates architecture diagrams. Leveraged Python PIL and a custom diagram generation pipeline to convert user prompts into editable and downloadable visuals.",
+      "technologies": ["Streamlit", "Python", "PIL", "AI Diagram Generator"]
+    },
         {
             "title": "Cryptocurrency-to-Fiat Conversion Platform",
             "description": "Developed a mobile application enabling cryptocurrency transactions with local vendors. Utilized the Polygon-powered blockchain for secure storage. Integrated a hardware component, the CryptoSwift box, for real-time speech notifications to vendors.",
@@ -16,19 +31,9 @@
             "technologies": ["RPA", "Healthcare", "Automation"]
         },
         {
-            "title": "Portfolio Website",
-            "description": "Created a responsive portfolio website using Next.js and Tailwind CSS. Showcased skills, projects, and achievements in an elegant design.",
-            "technologies": ["Next.js", "Tailwind CSS", "React", "TypeScript"]
-        },
-        {
             "title": "Visual Search Engine",
             "description": "Implemented dual classification leveraging Hugging Face inference and a bespoke model for deeper insights.",
             "technologies": ["Next.js", "TensorFlow", "MongoDB", "Flask"]
-        },
-        {
-            "title": "Customer Attrition Prediction",
-            "description": "Contributed to a Streamlit web application predicting customer attrition using Logistic Regression and K-Means Clustering.",
-            "technologies": ["Python", "Spark", "Streamlit", "Docker"]
         },
         {
             "title": "SIH1460 - AICTE Skills Assessment Program",
@@ -40,5 +45,6 @@
             "description": "Visualized air pollution data to infer the relation between pollution, population density, and weather.",
             "technologies": ["Power BI", "Excel", "Data Visualization"]
         }
-    ]
+   
+  ]
 }
